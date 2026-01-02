@@ -1,0 +1,27 @@
+{
+  "name": "app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "npx @tailwindcss/cli -i ./public/css/style.css -o ./public/css/output.css"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mattcarp/mc-kodi.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mattcarp/mc-kodi/issues"
+  },
+  "homepage": "https://github.com/mattcarp/mc-kodi#readme",
+  "devDependencies": {
+    "tailwindcss": "^4.1.18"
+  },
+  "dependencies": {
+    "http-server": "^14.1.1"
+  }
+}

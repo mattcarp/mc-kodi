@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MC Media Settings</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&amp;family=Spline+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="css/output.css" rel="stylesheet">
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white font-display h-screen w-full overflow-hidden flex selection:bg-primary selection:text-white">
+<aside class="w-64 border-r border-border-dark flex flex-col bg-[#131023] z-20 shrink-0">
+<div class="h-20 flex items-center px-6 gap-3 border-b border-border-dark">
+<div class="size-8 rounded-lg bg-primary flex items-center justify-center text-white shadow-[0_0_15px_rgba(51,13,242,0.4)]">
+<span class="material-symbols-outlined text-[20px]">movie</span>
+</div>
+<h1 class="font-bold text-lg tracking-tight">MC Media</h1>
+</div>
+<nav class="flex-1 px-3 py-6 space-y-1 overflow-y-auto">
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-text-secondary hover:bg-white/5 hover:text-white transition-colors group" href="#">
+<span class="material-symbols-outlined text-[22px] group-hover:scale-110 transition-transform">settings</span>
+<span class="text-sm font-medium">General</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg bg-primary text-white shadow-lg shadow-primary/20 transition-all" href="#">
+<span class="material-symbols-outlined text-[22px] fill-1">wifi</span>
+<span class="text-sm font-medium">Connectivity</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-text-secondary hover:bg-white/5 hover:text-white transition-colors group" href="#">
+<span class="material-symbols-outlined text-[22px] group-hover:scale-110 transition-transform">play_circle</span>
+<span class="text-sm font-medium">Playback</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-text-secondary hover:bg-white/5 hover:text-white transition-colors group" href="#">
+<span class="material-symbols-outlined text-[22px] group-hover:scale-110 transition-transform">closed_caption</span>
+<span class="text-sm font-medium">Audio &amp; Subtitles</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-text-secondary hover:bg-white/5 hover:text-white transition-colors group" href="#">
+<span class="material-symbols-outlined text-[22px] group-hover:scale-110 transition-transform">palette</span>
+<span class="text-sm font-medium">Display</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-text-secondary hover:bg-white/5 hover:text-white transition-colors group" href="#">
+<span class="material-symbols-outlined text-[22px] group-hover:scale-110 transition-transform">info</span>
+<span class="text-sm font-medium">About</span>
+</a>
+</nav>
+<div class="p-4 border-t border-border-dark">
+<button class="flex items-center gap-3 w-full px-3 py-2 rounded-lg text-text-secondary hover:text-white hover:bg-white/5 transition-colors">
+<div class="bg-center bg-no-repeat bg-cover rounded-full size-8 shrink-0 border border-input-border" data-alt="User profile picture placeholder, abstract dark gradient" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC6pybZjOwGv4vIiXPcNuZlrQiJ2iPEJGJ19CIFYIIXffEqXeGkTU7lZa6sn5s6xGhNoqeS6OpsnJCR_tnWCswLyvkb8U0pIkXzwMIrxa28wu0Rj7r1_Evx1XCHW2qWT8GwRmLiwN7M3IIAFIxIIRbANzA3_bMWqAUNsCdQaeNk1rg2o3GmAXyxVw96tSpKlXnbkKocrTgNQPOshHEs4zKwFQ8Zv91cyeyf96LQwjz_lf38PhQ05w0_p31jAj3SymDmdMy6nrRwpuPa");'></div>
+<div class="flex flex-col items-start overflow-hidden">
+<span class="text-xs font-bold truncate w-full text-left">Admin User</span>
+<span class="text-[10px] truncate w-full text-left text-text-secondary">Pro License</span>
+</div>
+<span class="material-symbols-outlined text-[16px] ml-auto">logout</span>
+</button>
+</div>
+</aside>
+<main class="flex-1 flex flex-col relative bg-[#131023] h-full min-w-0">
+<header class="h-20 flex items-center justify-between px-8 border-b border-border-dark bg-[#131023]/95 backdrop-blur-sm z-10 sticky top-0 shrink-0">
+<div class="flex flex-col justify-center">
+<h2 class="text-xl font-bold leading-tight">Connectivity Settings</h2>
+<p class="text-text-secondary text-sm">Manage connection to your Kodi media server</p>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex items-center gap-2 px-3 py-1.5 rounded-full bg-green-500/10 border border-green-500/20">
+<div class="size-2 rounded-full bg-green-500 animate-pulse"></div>
+<span class="text-xs font-semibold text-green-500">Connected</span>
+</div>
+<button class="size-9 flex items-center justify-center rounded-full hover:bg-white/10 transition-colors text-text-secondary hover:text-white">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+</header>
+<div class="flex-1 overflow-y-auto px-8 py-6 scroll-smooth">
+<div class="max-w-4xl mx-auto space-y-8 pb-20">
+<section class="space-y-4">
+<div class="flex items-center gap-3 text-white border-b border-border-dark pb-3">
+<span class="material-symbols-outlined text-primary">dns</span>
+<h3 class="text-lg font-semibold">Server Configuration</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-x-6 gap-y-4">
+<div class="md:col-span-8 flex flex-col gap-1">
+<label class="text-xs font-medium text-text-secondary">Host IP Address</label>
+<div class="relative group">
+<span class="absolute left-3 top-1/2 -translate-y-1/2 text-text-secondary group-focus-within:text-primary transition-colors material-symbols-outlined text-base">lan</span>
+<input class="w-full h-10 pl-10 pr-3 bg-surface-dark border border-input-border rounded-md text-white placeholder-text-secondary focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all font-mono text-sm leading-tight py-2" type="text" value="192.168.1.45"/>
+</div>
+</div>
+<div class="md:col-span-4 flex flex-col gap-1">
+<label class="text-xs font-medium text-text-secondary">Port Number</label>
+<div class="relative group">
+<span class="absolute left-3 top-1/2 -translate-y-1/2 text-text-secondary group-focus-within:text-primary transition-colors material-symbols-outlined text-base">tag</span>
+<input class="w-full h-10 pl-10 pr-3 bg-surface-dark border border-input-border rounded-md text-white placeholder-text-secondary focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all font-mono text-sm leading-tight py-2" type="number" value="8080"/>
+</div>
+</div>
+<div class="md:col-span-12">
+<p class="text-[11px] text-text-secondary flex items-center gap-1 leading-tight">
+<span class="material-symbols-outlined text-[13px]">info</span>
+                                Standard Kodi web server port is usually 8080. Check your Kodi System Settings &gt; Services.
+                             </p>
+</div>
+</div>
+</section>
+<section class="space-y-4">
+<div class="flex items-center gap-3 text-white border-b border-border-dark pb-3">
+<span class="material-symbols-outlined text-primary">lock</span>
+<h3 class="text-lg font-semibold">Authentication</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-4">
+<div class="flex flex-col gap-1">
+<label class="text-xs font-medium text-text-secondary">Username</label>
+<div class="relative group">
+<span class="absolute left-3 top-1/2 -translate-y-1/2 text-text-secondary group-focus-within:text-primary transition-colors material-symbols-outlined text-base">person</span>
+<input class="w-full h-10 pl-10 pr-3 bg-surface-dark border border-input-border rounded-md text-white placeholder-text-secondary focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all font-mono text-sm leading-tight py-2" type="text" value="kodi_admin"/>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<label class="text-xs font-medium text-text-secondary">Password</label>
+<div class="relative group">
+<span class="absolute left-3 top-1/2 -translate-y-1/2 text-text-secondary group-focus-within:text-primary transition-colors material-symbols-outlined text-base">key</span>
+<input class="w-full h-10 pl-10 pr-3 bg-surface-dark border border-input-border rounded-md text-white placeholder-text-secondary focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all font-mono text-sm leading-tight py-2" type="password" value="••••••••"/>
+</div>
+</div>
+</div>
+<div class="bg-surface-dark rounded-lg p-4 border border-input-border flex flex-col gap-3 text-sm">
+<div class="flex items-center justify-between">
+<div class="flex flex-col gap-0.5">
+<span class="font-medium text-white">Use SSL / HTTPS</span>
+<span class="text-xs text-text-secondary leading-tight">Secure connection for remote access over internet</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer" type="checkbox" value=""/>
+<div class="w-9 h-5 bg-[#292249] peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<div class="h-px w-full bg-border-dark"></div>
+<div class="flex items-center justify-between">
+<div class="flex flex-col gap-0.5">
+<span class="font-medium text-white">Wake on LAN</span>
+<span class="text-xs text-text-secondary leading-tight">Attempt to wake up server when app starts</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox" value=""/>
+<div class="w-9 h-5 bg-[#292249] peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+</div>
+<div class="flex justify-end pt-1">
+<button class class="px-4 py-2 rounded-md border border-input-border hover:bg-surface-dark text-white text-sm font-medium transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">cell_tower</span>
+                            Test Connection
+                        </button>
+</div>
+</section>
+<section class="space-y-4">
+<div class="flex items-center gap-3 text-white border-b border-border-dark pb-3">
+<span class="material-symbols-outlined text-primary">data_usage</span>
+<h3 class="text-lg font-semibold">Connection Details &amp; Health</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-4 text-sm">
+<div class="flex flex-col gap-1">
+<label class="text-xs font-medium text-text-secondary">Current Server IP</label>
+<span class="font-mono text-white bg-surface-dark px-3 py-2 rounded-md border border-input-border h-10 flex items-center text-sm">192.168.1.45</span>
+</div>
+<div class="flex flex-col gap-1">
+<label class="text-xs font-medium text-text-secondary">Current Server Port</label>
+<span class="font-mono text-white bg-surface-dark px-3 py-2 rounded-md border border-input-border h-10 flex items-center text-sm">8080</span>
+</div>
+<div class="flex flex-col gap-1">
+<label class="text-xs font-medium text-text-secondary">Real-time Latency</label>
+<span class="font-mono text-white bg-surface-dark px-3 py-2 rounded-md border border-input-border h-10 flex items-center text-sm">34 ms (Avg. 32 ms)</span>
+</div>
+<div class="flex flex-col gap-1">
+<label class="text-xs font-medium text-text-secondary">Protocol</label>
+<span class="font-mono text-white bg-surface-dark px-3 py-2 rounded-md border border-input-border h-10 flex items-center text-sm">HTTP/1.1 (Non-SSL)</span>
+</div>
+<div class="flex flex-col gap-1">
+<label class="text-xs font-medium text-text-secondary">Last Successful Ping</label>
+<span class="font-mono text-white bg-surface-dark px-3 py-2 rounded-md border border-input-border h-10 flex items-center text-sm">2023-10-27 14:32:01 UTC</span>
+</div>
+<div class="flex flex-col gap-1">
+<label class="text-xs font-medium text-text-secondary">Last Error Code</label>
+<span class="font-mono text-log-text-error bg-surface-dark px-3 py-2 rounded-md border border-input-border h-10 flex items-center text-sm">CONN_TIMEOUT (500)</span>
+</div>
+</div>
+</section>
+<section class="space-y-4">
+<div class="flex items-center gap-3 text-white border-b border-border-dark pb-3">
+<span class="material-symbols-outlined text-primary">router</span>
+<h3 class="text-lg font-semibold">Network Optimization</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-4">
+<div class="flex flex-col gap-1">
+<label class="text-xs font-medium text-text-secondary">Request Timeout</label>
+<select class="w-full h-10 px-3 bg-surface-dark border border-input-border rounded-md text-white focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all text-sm leading-tight py-2 font-mono">
+<option>5 seconds</option>
+<option selected="">10 seconds (Default)</option>
+<option>20 seconds</option>
+<option>60 seconds</option>
+</select>
+</div>
+<div class="flex flex-col gap-1">
+<label class="text-xs font-medium text-text-secondary">Cache Size</label>
+<select class="w-full h-10 px-3 bg-surface-dark border border-input-border rounded-md text-white focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all text-sm leading-tight py-2 font-mono">
+<option>128 MB</option>
+<option selected="">256 MB</option>
+<option>512 MB</option>
+<option>No Limit</option>
+</select>
+</div>
+</div>
+</section>
+<section class="space-y-4">
+<div class="flex items-center gap-3 text-white border-b border-border-dark pb-3">
+<span class="material-symbols-outlined text-primary">history</span>
+<h3 class="text-lg font-semibold">Recent Connection Activity</h3>
+</div>
+<div class="bg-log-bg rounded-lg p-4 border border-input-border text-xs font-mono text-white max-h-[250px] overflow-y-auto space-y-1 leading-tight">
+<div class="flex items-center gap-2">
+<span class="text-text-secondary w-[100px] shrink-0">14:32:01.012</span>
+<span class="text-log-text-success">INFO</span>
+<span class="flex-1">Successfully connected to Kodi server. Latency: 32ms.</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-text-secondary w-[100px] shrink-0">14:31:55.876</span>
+<span class="text-log-text-info">DEBUG</span>
+<span class="flex-1">Attempting connection to 192.168.1.45:8080.</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-text-secondary w-[100px] shrink-0">14:29:10.123</span>
+<span class="text-log-text-warn">WARN</span>
+<span class="flex-1">SSL/HTTPS is disabled. Data transmission may be insecure.</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-text-secondary w-[100px] shrink-0">14:28:45.999</span>
+<span class="text-log-text-success">INFO</span>
+<span class="flex-1">Wake-on-LAN packet sent to server MAC address.</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-text-secondary w-[100px] shrink-0">14:28:45.000</span>
+<span class="text-log-text-info">DEBUG</span>
+<span class="flex-1">Application started, initiating server connection.</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-text-secondary w-[100px] shrink-0">14:20:15.345</span>
+<span class="text-log-text-success">INFO</span>
+<span class="flex-1">Connection reset successfully.</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-text-secondary w-[100px] shrink-0">14:20:10.111</span>
+<span class="text-log-text-error">ERROR</span>
+<span class="flex-1">Connection timeout (500ms). Server unreachable.</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-text-secondary w-[100px] shrink-0">14:20:05.100</span>
+<span class="text-log-text-info">DEBUG</span>
+<span class="flex-1">Attempting connection to 192.168.1.45:8080.</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-text-secondary w-[100px] shrink-0">14:15:00.000</span>
+<span class="text-log-text-success">INFO</span>
+<span class="flex-1">Application started, initiating server connection.</span>
+</div>
+</div>
+</section>
+</div>
+</div>
+<footer class="h-16 border-t border-border-dark bg-[#131023] px-8 flex items-center justify-end gap-4 shrink-0 z-10">
+<button class="px-5 py-2 rounded-md text-white hover:bg-white/5 transition-colors text-sm font-medium">
+                Reset to Default
+            </button>
+<button class="px-7 py-2 rounded-md bg-primary hover:bg-blue-700 text-white shadow-lg shadow-primary/25 transition-all text-sm font-bold tracking-wide transform active:scale-95">
+                Save Changes
+            </button>
+</footer>
+</main>
+</body></html>

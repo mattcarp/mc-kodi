@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px
+    }
+::-webkit-scrollbar-track {
+    background: #131022
+    }
+::-webkit-scrollbar-thumb {
+    background: #292249;
+    border-radius: 4px
+    }select {
+    appearance: none;
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuCJoxYgiaBay-fUyy2-E5TqYBHuJBLdUNeIhUJGbiVVdlIBSlh7DkqltaVQJyM_OJd5E6NTAQ0RvS5d8PU-dZ3O1mZTKLTFe64_rnRpCHYDy5l2nSv2keo9HoH6EAebbsswtRmExkKqq9L9PGQhXZj4w5vYNf4bAsjpI8y08-ztVRHMxcrdrtihh5ELK_vK_B7GoQVGawxkAxdEW3wtYazH0AKvzyjZyP3PP2Bvd3fdcHPT5QiXc5GHDkBUICufQDVsdkZqIzzj8pNX);
+    background-repeat: no-repeat;
+    background-position: right 1rem center;
+    background-size: 1em
+    }
