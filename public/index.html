@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MC Media Library</title>
+<link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="css/output.css" rel="stylesheet">
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-white antialiased overflow-hidden h-screen w-full flex">
+<aside class="w-20 lg:w-64 bg-[#121118] border-r border-white/5 flex flex-col h-full shrink-0 transition-all duration-300">
+<div class="p-6 flex items-center gap-3">
+<div class="bg-center bg-no-repeat bg-cover rounded-xl size-10 shrink-0 shadow-[0_0_15px_rgba(51,13,242,0.5)]" data-alt="Abstract neon gradient logo for MC Media" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCyxWC0tkm0eiBF9wcP_qs64l-Py2Max-pSbMyxcVD-hmY_x0Bzbqy7G_sEeqiz9B1uiBxoIzcs-iszCA9_hxseQ6BUwMrZqd2-nI4ry4tfa4GM5NWDCZBQ9RW9q0rqCwulBZq8Cg6f0jhDXsnN9KdS5rB5qPBDliGsGtkEddATErnOjvf5W_dPfkkWOOncn5ESNnKVpfeJcRlZdufe6QMAfKvBNOBswvrMSqgS0auQ6LSnjhjCb0eTbVcaW4mm2oMwn2qpHGwCAqf-");'></div>
+<div class="hidden lg:flex flex-col">
+<h1 class="text-white text-lg font-bold leading-none tracking-tight">MC Media</h1>
+<div class="flex items-center gap-1.5 mt-1">
+<div class="size-2 rounded-full bg-emerald-500 animate-pulse"></div>
+<p class="text-[#a19cba] text-xs font-medium">Kodi Connected</p>
+</div>
+</div>
+</div>
+<nav class="flex flex-col gap-2 px-3 mt-4 flex-1">
+<a class="flex items-center gap-4 px-3 py-3 rounded-xl text-[#a19cba] hover:text-white hover:bg-white/5 transition-colors group" href="#">
+<span class="material-symbols-outlined text-[24px]">home</span>
+<span class="hidden lg:block text-sm font-medium">Home</span>
+</a>
+<a class="flex items-center gap-4 px-3 py-3 rounded-xl bg-primary text-white shadow-lg shadow-primary/25 transition-all" href="#">
+<span class="material-symbols-outlined text-[24px] fill-1">movie</span>
+<span class="hidden lg:block text-sm font-medium">Movies</span>
+</a>
+<a class="flex items-center gap-4 px-3 py-3 rounded-xl text-[#a19cba] hover:text-white hover:bg-white/5 transition-colors group" href="#">
+<span class="material-symbols-outlined text-[24px]">tv</span>
+<span class="hidden lg:block text-sm font-medium">TV Shows</span>
+</a>
+<a class="flex items-center gap-4 px-3 py-3 rounded-xl text-[#a19cba] hover:text-white hover:bg-white/5 transition-colors group" href="#">
+<span class="material-symbols-outlined text-[24px]">music_note</span>
+<span class="hidden lg:block text-sm font-medium">Music</span>
+</a>
+<a class="flex items-center gap-4 px-3 py-3 rounded-xl text-[#a19cba] hover:text-white hover:bg-white/5 transition-colors group" href="#">
+<span class="material-symbols-outlined text-[24px]">settings_remote</span>
+<span class="hidden lg:block text-sm font-medium">Remote</span>
+</a>
+</nav>
+<div class="p-4 mt-auto">
+<div class="bg-surface-input/50 rounded-xl p-3 flex items-center gap-3 border border-white/5">
+<div class="size-8 rounded-full bg-gradient-to-br from-purple-500 to-primary flex items-center justify-center text-xs font-bold">JD</div>
+<div class="hidden lg:flex flex-col overflow-hidden">
+<p class="text-sm font-medium truncate">John Doe</p>
+<p class="text-xs text-[#a19cba] truncate">Premium User</p>
+</div>
+</div>
+</div>
+</aside>
+<main class="flex-1 flex min-w-0 bg-background-light dark:bg-background-dark relative">
+<div class="flex-1 flex flex-col">
+<header class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 px-8 py-6 z-10">
+<div class="flex flex-col gap-1">
+<h2 class="text-3xl md:text-4xl font-black tracking-tight text-white">Library</h2>
+<p class="text-[#a19cba] text-sm">Browse your complete collection</p>
+</div>
+<div class="w-full md:max-w-md">
+<label class="flex w-full items-center h-12 rounded-full bg-surface-input focus-within:ring-2 focus-within:ring-primary/50 transition-all border border-white/5 overflow-hidden shadow-inner">
+<div class="pl-4 pr-2 text-[#a19cba] flex items-center justify-center">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="w-full bg-transparent border-none text-white placeholder:text-[#a19cba] focus:ring-0 text-sm h-full" placeholder="Search movies, tv shows, artists..." type="text"/>
+<button class="mr-1 p-2 rounded-full hover:bg-white/10 text-[#a19cba] transition-colors">
+<span class="material-symbols-outlined text-[20px]">mic</span>
+</button>
+</label>
+</div>
+</header>
+<div class="px-8 pb-4 flex flex-col gap-4 z-10">
+<div class="flex items-center gap-2 overflow-x-auto pb-2 scrollbar-hide mask-fade-right">
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-white text-black px-4 transition-transform active:scale-95">
+<span class="text-sm font-bold">All</span>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-surface-input border border-white/5 hover:bg-white/10 px-4 transition-all active:scale-95 group">
+<span class="text-white text-sm font-medium">Genre</span>
+<span class="material-symbols-outlined text-[18px] text-[#a19cba] group-hover:text-white">expand_more</span>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-surface-input border border-white/5 hover:bg-white/10 px-4 transition-all active:scale-95 group">
+<span class="text-white text-sm font-medium">Year</span>
+<span class="material-symbols-outlined text-[18px] text-[#a19cba] group-hover:text-white">expand_more</span>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-surface-input border border-white/5 hover:bg-white/10 px-4 transition-all active:scale-95 group">
+<span class="text-white text-sm font-medium">Resolution</span>
+<span class="material-symbols-outlined text-[18px] text-[#a19cba] group-hover:text-white">expand_more</span>
+</button>
+<div class="w-px h-6 bg-white/10 mx-1"></div>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-surface-input/50 border border-white/5 hover:bg-surface-input px-4 text-[#a19cba] hover:text-white transition-all">
+<span class="text-sm font-medium">Unwatched</span>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-surface-input/50 border border-white/5 hover:bg-surface-input px-4 text-[#a19cba] hover:text-white transition-all">
+<span class="text-sm font-medium">Recently Added</span>
+</button>
+</div>
+<div class="flex justify-between items-center mt-2">
+<p class="text-[#a19cba] text-sm"><span class="text-white font-bold">1,204</span> Movies</p>
+<div class="flex items-center gap-3">
+<div class="flex bg-surface-input rounded-full p-1 border border-white/5">
+<button class="p-2 text-[#a19cba] hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[20px]">grid_view</span>
+</button>
+<button class="p-2 text-white bg-white/10 rounded-full shadow-sm">
+<span class="material-symbols-outlined text-[20px]">view_list</span>
+</button>
+</div>
+<button class="flex items-center gap-2 h-10 px-5 rounded-full bg-primary hover:bg-primary/90 text-white text-sm font-bold tracking-wide transition-all active:scale-95 shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined text-[20px]">shuffle</span>
+<span>Shuffle</span>
+</button>
+<button class="lg:hidden flex items-center gap-2 h-10 px-5 rounded-full bg-surface-input hover:bg-white/10 text-white text-sm font-bold tracking-wide transition-all active:scale-95 border border-white/5">
+<span class="material-symbols-outlined text-[20px]">filter_list</span>
+<span>Filters</span>
+</button>
+</div>
+</div>
+</div>
+<div class="flex-1 overflow-y-auto px-8 pb-32 custom-scrollbar">
+<div class="bg-surface-dark rounded-xl shadow-xl ring-1 ring-white/5 overflow-hidden">
+<div class="grid grid-cols-[max-content,3fr,1.2fr,1.5fr,2fr,1fr,max-content,max-content] items-center gap-x-4 px-6 py-4 border-b border-white/5 text-[#a19cba] text-xs font-semibold uppercase tracking-wide">
+<button class="flex items-center gap-1.5 hover:text-white transition-colors">
+<span class="material-symbols-outlined text-sm">arrow_upward</span>
+<span>Thumb</span>
+</button>
+<button class="flex items-center gap-1.5 hover:text-white transition-colors text-white">
+<span class="material-symbols-outlined text-sm">unfold_more</span>
+<span>Title</span>
+</button>
+<button class="flex items-center gap-1.5 hover:text-white transition-colors">
+<span class="material-symbols-outlined text-sm">unfold_more</span>
+<span>Year</span>
+</button>
+<button class="flex items-center gap-1.5 hover:text-white transition-colors">
+<span class="material-symbols-outlined text-sm">unfold_more</span>
+<span>Genre</span>
+</button>
+<button class="flex items-center gap-1.5 hover:text-white transition-colors">
+<span class="material-symbols-outlined text-sm">unfold_more</span>
+<span>Director</span>
+</button>
+<button class="flex items-center gap-1.5 hover:text-white transition-colors">
+<span class="material-symbols-outlined text-sm">unfold_more</span>
+<span>Size</span>
+</button>
+<button class="flex items-center gap-1.5 hover:text-white transition-colors">
+<span class="material-symbols-outlined text-sm">unfold_more</span>
+<span>Status</span>
+</button>
+<div class="w-8 shrink-0"></div>
+</div>
+<div class="divide-y divide-white/5">
+<div class="grid grid-cols-[max-content,3fr,1.2fr,1.5fr,2fr,1fr,max-content,max-content] items-center gap-x-4 px-6 py-3 hover:bg-white/5 transition-colors group cursor-pointer">
+<div class="size-14 rounded-md overflow-hidden bg-surface-dark shrink-0">
+<img class="h-full w-full object-cover" data-alt="Dune Part Two thumbnail" src="https://lh3.googleusercontent.com/aida-public/AB6AXuArAnuy_hrnpLhb-Zalc4qtQX7EB82qcOxgROuErQx6pDYC6HWldLK-zraN8C4K4ARMvs1R21wSYY1hHTB1MC3-ywXIq7zew-k6oGPKuaOb5RwCAYlVbsqxK31CKIhNcybb-tCU45Y_yPUqIIzqbJwUY184I9jaRomQUA6s3tWlSdtJP-krR5CDoMpda8ZaN5rPM5DSkp75T2ZQXiWLJYSdTSS2I2M-Hv1X62CclnDguPXnnFe5TOawi4NqXK4m1nctPVL6HCv0NKdo"/>
+</div>
+<div class="flex flex-col overflow-hidden">
+<p class="text-base font-bold text-white truncate group-hover:text-primary transition-colors">Dune: Part Two</p>
+<p class="text-xs text-[#a19cba] truncate">8.9 • Sci-Fi • 2h 46m</p>
+</div>
+<p class="text-sm text-white font-medium">2024</p>
+<p class="text-sm text-white font-medium truncate">Sci-Fi</p>
+<p class="text-sm text-white font-medium truncate">Denis Villeneuve</p>
+<p class="text-sm text-white font-medium">12.5 GB</p>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-emerald-500 text-sm">check_circle</span>
+<span class="text-xs text-white font-medium">Watched</span>
+</div>
+<button class="text-[#a19cba] hover:text-white transition-colors opacity-0 group-hover:opacity-100">
+<span class="material-symbols-outlined text-lg">more_horiz</span>
+</button>
+</div>
+<div class="grid grid-cols-[max-content,3fr,1.2fr,1.5fr,2fr,1fr,max-content,max-content] items-center gap-x-4 px-6 py-3 hover:bg-white/5 transition-colors group cursor-pointer">
+<div class="size-14 rounded-md overflow-hidden bg-surface-dark shrink-0">
+<img class="h-full w-full object-cover" data-alt="The Batman thumbnail" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBveQYl1669Q3hFAa5MX1bOAAuoj6IlYips9lTYzs489jdcT_erBKJ-stqgmKrPDI2DM77JID0iKk3XObItG9j85b6SKYfi-5P3R_OLCGZkXYCm6c7kj1ROR7XRmaJ6KSkMeYNKoWEI0nd-v3IkJV4t_wxkFeu4KiwR-IbkvzpRydLPcISCVxMajtWh5da-3-M4CEALLL1nFu06-zLs7-7XOXrt1x8iRoJIEDER1hm7k4oYJdqksi81Pl-sNAYJZoZyJ_wWYxZXYuTI"/>
+</div>
+<div class="flex flex-col overflow-hidden">
+<p class="text-base font-bold text-white truncate group-hover:text-primary transition-colors">The Batman</p>
+<p class="text-xs text-[#a19cba] truncate">7.8 • Action • 2h 56m</p>
+</div>
+<p class="text-sm text-white font-medium">2022</p>
+<p class="text-sm text-white font-medium truncate">Action, Crime</p>
+<p class="text-sm text-white font-medium truncate">Matt Reeves</p>
+<p class="text-sm text-white font-medium">10.1 GB</p>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-amber-400 text-sm">visibility</span>
+<span class="text-xs text-white font-medium">Unwatched</span>
+</div>
+<button class="text-[#a19cba] hover:text-white transition-colors opacity-0 group-hover:opacity-100">
+<span class="material-symbols-outlined text-lg">more_horiz</span>
+</button>
+</div>
+<div class="grid grid-cols-[max-content,3fr,1.2fr,1.5fr,2fr,1fr,max-content,max-content] items-center gap-x-4 px-6 py-3 hover:bg-white/5 transition-colors group cursor-pointer">
+<div class="size-14 rounded-md overflow-hidden bg-surface-dark shrink-0">
+<img class="h-full w-full object-cover" data-alt="Blade Runner 2049 thumbnail" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtREzU9gXRvhDwO9u3Y6EMCNbN2R8rpFMShCLO6RQWPKdv3HbOcR3HEIOY34kr9Evmqjx1Qzy3cR-az7_7jQi_wc2dkAMoWe_nj8mBHwX-e9MpBlsC8chNGlIy5hDcAOq0rLaen6RXa9FX2yPPJ3Kmal_CkfuwFCpSBwIhqEnoainI8XgwHbr6ybj0c-Yt1h40fUe8yE84GUyuagVIr_qWtbCXn9DRT1oNR9FG18N83IeYrhapcqj45pant9fXJFRQhPHwNrMZkoR_"/>
+</div>
+<div class="flex flex-col overflow-hidden">
+<p class="text-base font-bold text-white truncate group-hover:text-primary transition-colors">Blade Runner 2049</p>
+<p class="text-xs text-[#a19cba] truncate">8.0 • Sci-Fi • 2h 44m</p>
+</div>
+<p class="text-sm text-white font-medium">2017</p>
+<p class="text-sm text-white font-medium truncate">Sci-Fi, Drama</p>
+<p class="text-sm text-white font-medium truncate">Denis Villeneuve</p>
+<p class="text-sm text-white font-medium">15.8 GB</p>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-red-500 text-sm">block</span>
+<span class="text-xs text-white font-medium">Not started</span>
+</div>
+<button class="text-[#a19cba] hover:text-white transition-colors opacity-0 group-hover:opacity-100">
+<span class="material-symbols-outlined text-lg">more_horiz</span>
+</button>
+</div>
+<div class="grid grid-cols-[max-content,3fr,1.2fr,1.5fr,2fr,1fr,max-content,max-content] items-center gap-x-4 px-6 py-3 hover:bg-white/5 transition-colors group cursor-pointer">
+<div class="size-14 rounded-md overflow-hidden bg-surface-dark shrink-0">
+<img class="h-full w-full object-cover" data-alt="Everything Everywhere All At Once thumbnail" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFtlduEG0iwp_M696MC9KpWttcBhyO2Y1sG2cdMQ0I5vJ54148jSLm4JOPkmXbuepdQ-FPgc4uVs3HL-XrJPsESJHyPUxSD-yCr_-igp_-O7ZvrKbDd5oPhAJ6cTYYlM4V7Q9UTWmFftCnFWIl2aUfVBt2EFKSzO_Zua90OA1bS69tBKzaMDyDbfA9VqmqGW0zFhJ7wWv9k_39Lsg_hq0gKUpVGHfPlb51a_XA2-Ksem4fsRcpNzHG3BXZ9lYnBvm5lBBPD_alTpsS"/>
+</div>
+<div class="flex flex-col overflow-hidden">
+<p class="text-base font-bold text-white truncate group-hover:text-primary transition-colors">Everything Everywhere All At Once</p>
+<p class="text-xs text-[#a19cba] truncate">8.1 • Adventure • 2h 19m</p>
+</div>
+<p class="text-sm text-white font-medium">2022</p>
+<p class="text-sm text-white font-medium truncate">Adventure, Comedy</p>
+<p class="text-sm text-white font-medium truncate">Daniels</p>
+<p class="text-sm text-white font-medium">9.2 GB</p>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-emerald-500 text-sm">check_circle</span>
+<span class="text-xs text-white font-medium">Watched</span>
+</div>
+<button class="text-[#a19cba] hover:text-white transition-colors opacity-0 group-hover:opacity-100">
+<span class="material-symbols-outlined text-lg">more_horiz</span>
+</button>
+</div>
+<div class="grid grid-cols-[max-content,3fr,1.2fr,1.5fr,2fr,1fr,max-content,max-content] items-center gap-x-4 px-6 py-3 hover:bg-white/5 transition-colors group cursor-pointer">
+<div class="size-14 rounded-md overflow-hidden bg-surface-dark shrink-0">
+<img class="h-full w-full object-cover" data-alt="The Godfather thumbnail" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBThW6OCXteh-xAlOK3JJJ79cabcwMVfAu7iQCp8Sv2ygeAs16ogYhNx4MptlbFEXwg0ThBz7Lf20mzT10oWx8cxPvm8g6h8PpvWuvuZ5vuna_HWA5wZVSrxMPRsa8OLyuIHEuGN2z3CxB6S20k0pNAo38H4pyZXYdwLKSwZZn9i8nKHi9ZV633InIAEN2uGoMlkH_KBP5KgqM7AYv0Vh2mrTEFUJo4JrX2ZQtL5PCpcBkCDd82wrjhM-yLVMSxo_Bdzq7VBA3HkMVr"/>
+</div>
+<div class="flex flex-col overflow-hidden">
+<p class="text-base font-bold text-white truncate group-hover:text-primary transition-colors">The Godfather</p>
+<p class="text-xs text-[#a19cba] truncate">9.2 • Crime • 2h 55m</p>
+</div>
+<p class="text-sm text-white font-medium">1972</p>
+<p class="text-sm text-white font-medium truncate">Crime, Drama</p>
+<p class="text-sm text-white font-medium truncate">Francis Ford Coppola</p>
+<p class="text-sm text-white font-medium">8.7 GB</p>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-emerald-500 text-sm">check_circle</span>
+<span class="text-xs text-white font-medium">Watched</span>
+</div>
+<button class="text-[#a19cba] hover:text-white transition-colors opacity-0 group-hover:opacity-100">
+<span class="material-symbols-outlined text-lg">more_horiz</span>
+</button>
+</div>
+<div class="grid grid-cols-[max-content,3fr,1.2fr,1.5fr,2fr,1fr,max-content,max-content] items-center gap-x-4 px-6 py-3 hover:bg-white/5 transition-colors group cursor-pointer">
+<div class="size-14 rounded-md overflow-hidden bg-surface-dark shrink-0">
+<img class="h-full w-full object-cover" data-alt="Inception thumbnail" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDt1uXxLNMril6F7YXZpOhh5WOc67xMykhjM22DMdYKhva_IKxfkUpFcBYTSKtNSqDpFj3cqLLUv2uPrGk-xH_e4_aPpmEln3peMYoVIgJEE4BnNmlM4-u-5LGlFte3wvhFxBeiHF00BscPeHubC7wyJJrAkD0vZV2jHtilAHQ00dys3U5GlPGOIndF6USgc6Ke0abXFGZDB8C5IhJHsdLZL7J_NCj9YpSF_ZNTZlYCDVyJoqLC8BI0wjuxTnHzz9cgdV8-MOCKLf55"/>
+</div>
+<div class="flex flex-col overflow-hidden">
+<p class="text-base font-bold text-white truncate group-hover:text-primary transition-colors">Inception</p>
+<p class="text-xs text-[#a19cba] truncate">8.8 • Sci-Fi • 2h 28m</p>
+</div>
+<p class="text-sm text-white font-medium">2010</p>
+<p class="text-sm text-white font-medium truncate">Sci-Fi, Action</p>
+<p class="text-sm text-white font-medium truncate">Christopher Nolan</p>
+<p class="text-sm text-white font-medium">11.3 GB</p>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-emerald-500 text-sm">check_circle</span>
+<span class="text-xs text-white font-medium">Watched</span>
+</div>
+<button class="text-[#a19cba] hover:text-white transition-colors opacity-0 group-hover:opacity-100">
+<span class="material-symbols-outlined text-lg">more_horiz</span>
+</button>
+</div>
+<div class="grid grid-cols-[max-content,3fr,1.2fr,1.5fr,2fr,1fr,max-content,max-content] items-center gap-x-4 px-6 py-3 hover:bg-white/5 transition-colors group cursor-pointer">
+<div class="size-14 rounded-md overflow-hidden bg-surface-dark shrink-0">
+<img class="h-full w-full object-cover" data-alt="Star Wars: A New Hope thumbnail" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAyGwtNZ_4rS98juEDDFfqPjAUER7Bc8QnElc_RjjeFJn6AX01Vyp1ydn9FrxkoOntXUtrhEdGWIZF_gq-r5FNA0pAfgrQmoLP2FdKyJT2Pumz576WPgwvxlcA1G61UmPSMror2ZYw-yV-ioN1xJ2IYxb8xcX7-6JoWpoi6wbRHhkDO9ZgjlD-uwtSzFR1ykY8i3psvuad--_MjRZiky_KVy3lnYDo7f1r_yxgc9gEBe5ekmPzzUBmOtD0flFpYkcdnQw2cQYR_VnIB"/>
+</div>
+<div class="flex flex-col overflow-hidden">
+<p class="text-base font-bold text-white truncate group-hover:text-primary transition-colors">Star Wars: A New Hope</p>
+<p class="text-xs text-[#a19cba] truncate">8.6 • Sci-Fi • 2h 1m</p>
+</div>
+<p class="text-sm text-white font-medium">1977</p>
+<p class="text-sm text-white font-medium truncate">Sci-Fi, Adventure</p>
+<p class="text-sm text-white font-medium truncate">George Lucas</p>
+<p class="text-sm text-white font-medium">7.9 GB</p>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-emerald-500 text-sm">check_circle</span>
+<span class="text-xs text-white font-medium">Watched</span>
+</div>
+<button class="text-[#a19cba] hover:text-white transition-colors opacity-0 group-hover:opacity-100">
+<span class="material-symbols-outlined text-lg">more_horiz</span>
+</button>
+</div>
+<div class="grid grid-cols-[max-content,3fr,1.2fr,1.5fr,2fr,1fr,max-content,max-content] items-center gap-x-4 px-6 py-3 hover:bg-white/5 transition-colors group cursor-pointer">
+<div class="size-14 rounded-md overflow-hidden bg-surface-dark shrink-0">
+<img class="h-full w-full object-cover" data-alt="The Conjuring thumbnail" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAg5Z_k8Bj6ZevEcepN364tZKpP0bE0vKrG6nTNttgq9wH3bCCdJPDejY5B1IvfsbCTJ3eXDE5wU4zNAO4ywDjdS-hhXfmRAApaK0EXoZyWbfiCcmyiy_VRkgCWEj7SGxbJ4fbuZhytBijvopDeusPIDPX8Ndmj7J2Rjf-FSxxDU8jJyY4Fd73-sVkahLwNq-mNEhgLckly5qFNA5TVZ3XHcH8xK-lwS-1Z2WOfOq3PA06XBOP4dE_jfP4WsTFUO5BUScdbXIhDlbWa"/>
+</div>
+<div class="flex flex-col overflow-hidden">
+<p class="text-base font-bold text-white truncate group-hover:text-primary transition-colors">The Conjuring</p>
+<p class="text-xs text-[#a19cba] truncate">7.5 • Horror • 1h 52m</p>
+</div>
+<p class="text-sm text-white font-medium">2013</p>
+<p class="text-sm text-white font-medium truncate">Horror, Thriller</p>
+<p class="text-sm text-white font-medium truncate">James Wan</p>
+<p class="text-sm text-white font-medium">6.8 GB</p>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-amber-400 text-sm">visibility</span>
+<span class="text-xs text-white font-medium">Unwatched</span>
+</div>
+<button class="text-[#a19cba] hover:text-white transition-colors opacity-0 group-hover:opacity-100">
+<span class="material-symbols-outlined text-lg">more_horiz</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="absolute bottom-0 left-0 right-0 bg-[#0c0a13]/95 backdrop-blur-xl border-t border-white/10 px-6 py-3 flex items-center justify-between z-20 shadow-[0_-5px_20px_rgba(0,0,0,0.5)]">
+<div class="flex items-center gap-4 w-1/4">
+<div class="relative size-14 rounded-lg overflow-hidden shrink-0 group cursor-pointer">
+<img class="h-full w-full object-cover" data-alt="Thumbnail for Dune movie playing" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3qdR-mVgIW-t0uEyMaZH9WLIJMVjl3MTZMWXYYfhY4ZFj4iLoR2ge6EjKqE_HdXRE2YAMMhQiT6JxsrjFuyffBjP-s3fcEmOHjuZiUE3yMXCD32rLowan6AyTix9376J30gNwjJ_n6Zep17n0k37t8B5HYxBOjTogAqutQePCLYQElRpdDa-soDd9SkgHLfxmABpqOoQnT3lM4TZo2Lr4PJt4uN_i51RJTe-tW2uqQbnYxIj-GtUwyPSlqRQkUsevvDxoljvBcBh7"/>
+<div class="absolute inset-0 bg-black/40 hidden group-hover:flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-lg">expand_less</span>
+</div>
+</div>
+<div class="flex flex-col overflow-hidden">
+<h4 class="text-sm font-bold text-white truncate">Dune: Part Two</h4>
+<p class="text-xs text-[#a19cba] truncate">Paul Atreides unites with Chani...</p>
+</div>
+<button class="text-[#a19cba] hover:text-primary transition-colors ml-2">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+</div>
+<div class="flex flex-col items-center flex-1 max-w-2xl px-4 gap-1">
+<div class="flex items-center gap-6">
+<button class="text-[#a19cba] hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[20px]">shuffle</span>
+</button>
+<button class="text-white hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[28px] fill-1">skip_previous</span>
+</button>
+<button class="bg-primary hover:bg-primary/90 text-white rounded-full p-2 shadow-lg shadow-primary/30 transition-transform active:scale-95">
+<span class="material-symbols-outlined text-[32px] fill-1">pause</span>
+</button>
+<button class="text-white hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[28px] fill-1">skip_next</span>
+</button>
+<button class="text-[#a19cba] hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[20px]">repeat</span>
+</button>
+</div>
+<div class="flex items-center gap-3 w-full">
+<span class="text-[10px] text-[#a19cba] font-mono">1:24:30</span>
+<div class="flex-1 h-1 bg-surface-input rounded-full overflow-hidden cursor-pointer group">
+<div class="h-full w-[45%] bg-primary relative group-hover:bg-primary/80">
+<div class="absolute right-0 top-1/2 -translate-y-1/2 size-3 bg-white rounded-full shadow-md opacity-0 group-hover:opacity-100"></div>
+</div>
+</div>
+<span class="text-[10px] text-[#a19cba] font-mono">2:46:00</span>
+</div>
+</div>
+<div class="flex items-center justify-end gap-3 w-1/4">
+<button class="text-[#a19cba] hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[20px]">lyrics</span>
+</button>
+<button class="text-[#a19cba] hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[20px]">devices</span>
+</button>
+<div class="flex items-center gap-2 group">
+<span class="material-symbols-outlined text-[20px] text-[#a19cba]">volume_up</span>
+<div class="w-20 h-1 bg-surface-input rounded-full overflow-hidden cursor-pointer">
+<div class="h-full w-[70%] bg-white group-hover:bg-primary transition-colors"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<aside class="fixed right-0 top-0 bottom-0 w-80 bg-surface-dark/95 backdrop-blur-xl border-l border-white/5 flex flex-col h-full z-30 transform translate-x-full transition-transform duration-300 lg:static lg:translate-x-0 lg:w-72 lg:shrink-0 lg:border-l lg:bg-transparent lg:backdrop-blur-none">
+<div class="flex items-center justify-between p-6 pb-4 border-b border-white/5 lg:hidden">
+<h3 class="text-xl font-bold text-white">Advanced Filters</h3>
+<button class="text-[#a19cba] hover:text-white">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<div class="p-6 flex flex-col gap-6 overflow-y-auto custom-scrollbar flex-1">
+<div class="flex flex-col gap-3">
+<h4 class="text-sm font-semibold uppercase text-[#a19cba]">Genres</h4>
+<div class="flex flex-wrap gap-2">
+<button class="px-3 py-1.5 rounded-full text-sm font-medium bg-primary text-white">Action</button>
+<button class="px-3 py-1.5 rounded-full text-sm font-medium bg-surface-input border border-white/5 text-white hover:bg-white/10">Sci-Fi</button>
+<button class="px-3 py-1.5 rounded-full text-sm font-medium bg-surface-input border border-white/5 text-white hover:bg-white/10">Drama</button>
+<button class="px-3 py-1.5 rounded-full text-sm font-medium bg-surface-input border border-white/5 text-white hover:bg-white/10">Horror</button>
+<button class="px-3 py-1.5 rounded-full text-sm font-medium bg-surface-input border border-white/5 text-white hover:bg-white/10">Comedy</button>
+<button class="px-3 py-1.5 rounded-full text-sm font-medium bg-surface-input border border-white/5 text-white hover:bg-white/10">Thriller</button>
+</div>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="text-sm font-semibold uppercase text-[#a19cba]">Years</h4>
+<div class="flex flex-wrap gap-2">
+<button class="px-3 py-1.5 rounded-full text-sm font-medium bg-surface-input border border-white/5 text-white hover:bg-white/10">2024</button>
+<button class="px-3 py-1.5 rounded-full text-sm font-medium bg-surface-input border border-white/5 text-white hover:bg-white/10">2023</button>
+<button class="px-3 py-1.5 rounded-full text-sm font-medium bg-primary text-white">2022</button>
+<button class="px-3 py-1.5 rounded-full text-sm font-medium bg-surface-input border border-white/5 text-white hover:bg-white/10">2020s</button>
+<button class="px-3 py-1.5 rounded-full text-sm font-medium bg-surface-input border border-white/5 text-white hover:bg-white/10">2010s</button>
+<button class="px-3 py-1.5 rounded-full text-sm font-medium bg-surface-input border border-white/5 text-white hover:bg-white/10">1990s</button>
+<button class="px-3 py-1.5 rounded-full text-sm font-medium bg-surface-input border border-white/5 text-white hover:bg-white/10">1980s</button>
+<button class="px-3 py-1.5 rounded-full text-sm font-medium bg-surface-input border border-white/5 text-white hover:bg-white/10">1970s</button>
+</div>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="text-sm font-semibold uppercase text-[#a19cba]">Watch Status</h4>
+<div class="flex flex-col gap-2">
+<label class="flex items-center gap-3 cursor-pointer">
+<input class="form-checkbox size-5 rounded-md text-primary bg-surface-input border-white/20 focus:ring-primary checked:focus:bg-primary transition-colors" type="checkbox"/>
+<span class="text-sm text-white">Unwatched</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer">
+<input checked="" class="form-checkbox size-5 rounded-md text-primary bg-surface-input border-white/20 focus:ring-primary checked:focus:bg-primary transition-colors" type="checkbox"/>
+<span class="text-sm text-white">Watched</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer">
+<input class="form-checkbox size-5 rounded-md text-primary bg-surface-input border-white/20 focus:ring-primary checked:focus:bg-primary transition-colors" type="checkbox"/>
+<span class="text-sm text-white">In Progress</span>
+</label>
+</div>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="text-sm font-semibold uppercase text-[#a19cba]">Video Quality</h4>
+<div class="flex flex-wrap gap-2">
+<button class="px-3 py-1.5 rounded-full text-sm font-medium bg-primary text-white">4K HDR</button>
+<button class="px-3 py-1.5 rounded-full text-sm font-medium bg-surface-input border border-white/5 text-white hover:bg-white/10">4K</button>
+<button class="px-3 py-1.5 rounded-full text-sm font-medium bg-surface-input border border-white/5 text-white hover:bg-white/10">1080p</button>
+<button class="px-3 py-1.5 rounded-full text-sm font-medium bg-surface-input border border-white/5 text-white hover:bg-white/10">720p</button>
+</div>
+</div>
+</div>
+<div class="p-6 pt-4 border-t border-white/5 flex justify-between gap-4">
+<button class="flex-1 h-10 px-5 rounded-full bg-surface-input hover:bg-white/10 text-white text-sm font-bold tracking-wide transition-all border border-white/5">
+<span>Clear All</span>
+</button>
+<button class="flex-1 h-10 px-5 rounded-full bg-primary hover:bg-primary/90 text-white text-sm font-bold tracking-wide transition-all active:scale-95 shadow-lg shadow-primary/20">
+<span>Apply Filters</span>
+</button>
+</div>
+</aside>
+</main>
+<style>.custom-scrollbar::-webkit-scrollbar {
+            width: 8px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background-color: #2b2839;
+            border-radius: 20px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+            background-color: #330df2;
+        }.scrollbar-hide::-webkit-scrollbar {
+            display: none;
+        }
+        .scrollbar-hide {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }.mask-fade-right {
+            -webkit-mask-image: linear-gradient(to right, black 90%, transparent 100%);
+            mask-image: linear-gradient(to right, black 90%, transparent 100%);
+        }
+    </style>
+</body></html>
